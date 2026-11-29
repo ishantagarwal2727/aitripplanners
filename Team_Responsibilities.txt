@@ -1,0 +1,21 @@
+Assigned responsibilities — confirm actual contributions before submission.
+
+Divisha Singh (S26CSEU3617)
+Team Leader & Project Integration
+Menu workflow, module integration and coordination
+
+Ishant Agarwal (S26CSEU2772)
+Python Developer & Recommendation Logic
+Budget filtering, scoring and ranking
+
+Aanya Maurya (S26CSEU3615)
+Destination Research & Budget Calculation
+Destination dataset and expense estimation
+
+Khaitan Saini (S26CSEU2735)
+Itinerary Generation & CSV File Handling
+Day-wise plans and saving/retrieving trips
+
+Piyush Sharma (S26CSEU2756)
+Testing, Input Validation & Documentation
+Input checks, test cases and project documentation
